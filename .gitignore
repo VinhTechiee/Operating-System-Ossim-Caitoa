@@ -1,0 +1,22 @@
+# Build artifacts
+obj/
+os
+sched
+mem
+pdg
+*.o
+src/*.lst
+
+# Generated run outputs and verification logs
+input/*.output
+output/*.output
+output/final_verify/actual/
+output/final_verify/diff/
+output/final_verify/final_summary.txt
+*.log
+*.diff
+
+# Editor / OS files
+.DS_Store
+.vscode/
+.idea/
